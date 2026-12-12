@@ -1,0 +1,20 @@
+Python is a high-level programming language.
+It was created by Guido van Rossum and first released in 1991.
+Python emphasizes code readability with its clean and simple syntax.
+It uses indentation to define code blocks instead of curly braces.
+Python is an interpreted language, meaning code runs line by line.
+It supports multiple programming styles, including object-oriented and functional programming.
+Python is dynamically typed, so you dont need to declare variable types.
+It is widely used in web development, automation, data science, and artificial intelligence.
+Frameworks like Django and FastAPI make building web backends fast and efficient.
+Python supports powerful libraries such as NumPy and Pandas for data analysis.
+For machine learning and AI, developers rely on tools like TensorFlow and PyTorch.
+It is also a top choice for scripting and automating repetitive daily tasks.
+Python is cross-platform and runs smoothly on Windows, macOS, and Linux.
+It comes with a comprehensive standard library often called "batteries included."
+The Python Package Index (PyPI) hosts hundreds of thousands of third-party packages.
+Major tech companies like Google, Netflix, and Instagram use Python in production.
+Python is an ideal first language for beginners entering the tech field.
+At the same time, it is powerful enough for complex enterprise applications.
+Python is open-source and completely free to use and distribute.
+It remains one of the most popular languages thanks to its large, supportive developer community.
