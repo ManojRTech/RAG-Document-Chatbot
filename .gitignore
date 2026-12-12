@@ -10,3 +10,4 @@ __pycache__/
 chroma_db/
 
 .vscode/
+chatbot/memory_practice.py
