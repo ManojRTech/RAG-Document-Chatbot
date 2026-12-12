@@ -11,3 +11,7 @@ chroma_db/
 
 .vscode/
 chatbot/memory_practice.py
+rag-document-chatbot/main2.py
+rag-document-chatbot/embedding_test.py
+rag-document-chatbot/summary.txt  
+rag-document-chatbot/notes.txt 
